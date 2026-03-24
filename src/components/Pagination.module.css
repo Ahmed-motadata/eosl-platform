@@ -1,0 +1,81 @@
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    margin-top: 10px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navBtn {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    padding: 4px;
+    border-radius: 4px;
+    color: var(--text-muted);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.pages {
+    display: flex;
+    gap: 4px;
+}
+
+.pageBtn {
+    min-width: 28px;
+    width: auto;
+    padding: 0 6px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.pageBtn.active {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    border-color: var(--primary);
+    font-weight: 500;
+}
+
+.ellipsis {
+    padding: 0 4px;
+    color: var(--text-muted);
+}
+
+.pageSize {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.select {
+    padding: 4px 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: white;
+    outline: none;
+}
+
+.mutedText {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.right {
+    font-size: 12px;
+    color: var(--text-muted);
+}

@@ -1,0 +1,80 @@
+.statContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+}
+
+.cardLabel {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.cardValue {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 8px;
+}
+
+.cardSubtext {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.positive {
+    color: var(--status-online);
+    font-weight: 600;
+}
+
+.progressHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.progressValue {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--status-online);
+}
+
+.progressBar {
+    height: 6px;
+    background-color: #f1f5f9;
+    border-radius: 3px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.progressInner {
+    height: 100%;
+    background-color: var(--status-online);
+}
+
+.progressLabels {
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.online {
+    color: var(--status-online);
+}
+
+.offline {
+    color: var(--status-offline);
+}

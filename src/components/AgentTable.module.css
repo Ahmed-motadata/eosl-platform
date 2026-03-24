@@ -1,0 +1,153 @@
+.tableWrapper {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.tableControls {
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.searchContainer {
+    flex: 1;
+    max-width: 400px;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    outline: none;
+    font-size: 13px;
+}
+
+.searchInput:focus {
+    border-color: var(--primary);
+}
+
+.rightControls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filterBtn {
+    background: none;
+    border: 1px solid var(--border-color);
+    padding: 6px 12px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-main);
+    cursor: pointer;
+}
+
+.iconBtn {
+    background: none;
+    border: 1px solid var(--border-color);
+    padding: 6px;
+    border-radius: 4px;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.actionBtn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.actionBtn:hover {
+    background-color: var(--primary-hover);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.table th {
+    text-align: left;
+    padding: 12px 16px;
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-weight: 500;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.checkboxCell {
+    width: 40px;
+    text-align: center !important;
+}
+
+.idCell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.statusDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.online {
+    background-color: var(--status-online);
+}
+
+.warning {
+    background-color: var(--status-warning);
+}
+
+.offline {
+    background-color: var(--status-offline);
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.viewBtn,
+.deleteBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.viewBtn:hover {
+    background-color: #f1f5f9;
+    color: var(--primary);
+}
+
+.deleteBtn:hover {
+    background-color: #fee2e2;
+    color: var(--status-offline);
+}
